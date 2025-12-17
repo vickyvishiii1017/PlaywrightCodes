@@ -12,7 +12,6 @@ test("Adactin Booking",async ({page})=>{
   const bookTheHotel = new Book_Hotel(page);
   const bookConfirm = new Booking_Confirm(page);
 
-
 await page.waitForTimeout(3000);
   await login.NavigateToApp();
   await login.enterUserName("vicky1017");
@@ -47,6 +46,4 @@ await page.waitForTimeout(3000);
 
   await page.waitForTimeout(2000);
   await bookConfirm.itinerary_Page();
-  
-
 })
