@@ -1,0 +1,8 @@
+{
+    "empname":"vicky",
+    "skills":["java","playwright","js"],
+    "phone":[
+        {"home":"12345"},
+        {"mobile":"9863426718"}
+    ]
+}
